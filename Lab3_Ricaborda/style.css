@@ -1,0 +1,116 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: lightgreen;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2e7d32;
+  padding: 15px;
+  color: white;
+}
+
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px; 
+  margin-left: auto;
+}
+
+header nav li {
+  margin: 15px;
+}  
+
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #c8e6c9;
+}
+
+header input {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+#HeadInfo {
+  margin: 40px;
+  text-align: center;
+  font-size: 3rem;   /* bigger size for heading */
+  font-weight: bold;
+  color: #2e7d32;    /* optional: green accent */
+}
+
+
+/*Plant */
+.plant {
+  display: flex;              /* side by side layout */
+  align-items: flex-start;        /* vertically center image + text */
+  justify-content: flex-start;    /* centers the whole block on the page */
+  gap: 20px;                  /* space between image and text */
+  margin: 40px;
+}
+
+.plant img {
+  width: 400px;               /* fixed image size */
+  height: auto;               /* keep proportions */
+  border-radius: 20px;        /* optional rounded corners */
+}
+
+.plant-info {
+  max-width: 400px;           /* keep text column balanced */
+}
+
+.plant-info p {
+  font-size: 1rem;
+  text-align: left;
+  line-height: 1.5;
+  margin: 0;
+   text-align: justify;
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 30px;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  color: white;
+  background: #2e7d32;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.circle:hover {
+  transform: scale(1.1);
+  background: yellowgreen;
+}
+
